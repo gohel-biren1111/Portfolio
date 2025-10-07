@@ -1,7 +1,7 @@
 import React, { useState, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'framer-motion';
-import { SiReact, SiNextdotjs, SiJavascript, SiTypescript, SiHtml5, SiCss3, SiTailwindcss, SiRedux, SiFramer, SiNodedotjs, SiExpress, SiMongodb, SiGit, SiGithub, SiVisualstudiocode, SiFigma, SiWebpack, SiVite, SiFirebase } from 'react-icons/si';
+import { SiReact, SiNextdotjs, SiJavascript, SiTypescript, SiHtml5, SiCss3, SiTailwindcss, SiRedux, SiFramer, SiNodedotjs, SiExpress, SiMongodb, SiGit, SiGithub, SiVscodium, SiFigma, SiWebpack, SiVite, SiFirebase } from 'react-icons/si';
 import { FiCode } from 'react-icons/fi';
 import styles from './Skills.module.scss';
 import { skills } from '../../data/mockData';

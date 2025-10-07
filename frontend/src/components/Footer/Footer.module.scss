@@ -1,0 +1,173 @@
+.footer {
+  background: #1a1a2e;
+  color: #ffffff;
+  padding: 3rem 2rem 1.5rem;
+
+  [data-theme='dark'] & {
+    background: #0a0a15;
+  }
+
+  @media (max-width: 768px) {
+    padding: 2rem 1rem 1rem;
+  }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 2rem;
+
+  @media (max-width: 968px) {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+}
+
+.about {
+  h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #10b981;
+  }
+
+  p {
+    color: #cbd5e0;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.socialLinks {
+  display: flex;
+  gap: 1rem;
+
+  @media (max-width: 968px) {
+    justify-content: center;
+  }
+}
+
+.socialButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: #10b981;
+    transform: translateY(-5px);
+  }
+}
+
+.quickLinks,
+.contact {
+  h4 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #10b981;
+  }
+}
+
+.linkList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.linkItem {
+  color: #cbd5e0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  display: inline-block;
+
+  &::before {
+    content: '→';
+    position: absolute;
+    left: -20px;
+    opacity: 0;
+    transition: all 0.3s ease;
+  }
+
+  &:hover {
+    color: #10b981;
+    padding-left: 20px;
+
+    &::before {
+      opacity: 1;
+      left: 0;
+    }
+  }
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #cbd5e0;
+  margin-bottom: 0.75rem;
+  transition: color 0.3s ease;
+
+  @media (max-width: 968px) {
+    justify-content: center;
+  }
+
+  &:hover {
+    color: #10b981;
+  }
+
+  svg {
+    flex-shrink: 0;
+  }
+}
+
+.bottom {
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+.copyright {
+  color: #cbd5e0;
+  font-size: 0.95rem;
+
+  .heart {
+    color: #ef4444;
+    display: inline-block;
+    animation: heartbeat 1.5s ease-in-out infinite;
+  }
+
+  .name {
+    color: #10b981;
+    font-weight: 600;
+  }
+}
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  10%, 30% {
+    transform: scale(1.1);
+  }
+  20%, 40% {
+    transform: scale(1);
+  }
+}

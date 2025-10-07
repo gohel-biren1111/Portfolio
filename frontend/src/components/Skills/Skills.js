@@ -28,7 +28,7 @@ const Skills = () => {
     firebase: <SiFirebase />,
     git: <SiGit />,
     github: <SiGithub />,
-    vscode: <SiVisualstudiocode />,
+    vscode: <SiVscodium />,
     figma: <SiFigma />,
     webpack: <SiWebpack />,
     vite: <SiVite />
